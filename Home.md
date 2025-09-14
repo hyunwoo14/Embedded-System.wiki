@@ -1,3 +1,3 @@
 ### 실습 보고서
-+ [1주차 임베디드 시스템이란?](https://github.com/hyunwoo14/Embedded-System/wiki/1%EC%A3%BC%EC%B0%A8_%EC%9E%84%EB%B2%A0%EB%94%94%EB%93%9C-%EC%8B%9C%EC%8A%A4%ED%85%9C%EC%9D%B4%EB%9E%80%3F)
-+ [2주차 개발 환경 구축](url)
++ [1주차_임베디드 시스템이란?](https://github.com/hyunwoo14/Embedded-System/wiki/1%EC%A3%BC%EC%B0%A8_%EC%9E%84%EB%B2%A0%EB%94%94%EB%93%9C-%EC%8B%9C%EC%8A%A4%ED%85%9C%EC%9D%B4%EB%9E%80%3F)
++ [2주차_개발 환경 구축](url)
