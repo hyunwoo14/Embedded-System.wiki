@@ -2,3 +2,4 @@
 + [1주차_임베디드 시스템이란?](https://github.com/hyunwoo14/Embedded-System/wiki/1%EC%A3%BC%EC%B0%A8_%EC%9E%84%EB%B2%A0%EB%94%94%EB%93%9C-%EC%8B%9C%EC%8A%A4%ED%85%9C%EC%9D%B4%EB%9E%80%3F)
 + [2주차_개발 환경 구축](https://github.com/hyunwoo14/Embedded-System/wiki/2%EC%A3%BC%EC%B0%A8_%EA%B0%9C%EB%B0%9C%ED%99%98%EA%B2%BD-%EA%B5%AC%EC%B6%95)
 + [3주차_리눅스 연습](https://github.com/hyunwoo14/Embedded-System/wiki/3%EC%A3%BC%EC%B0%A8_%EB%A6%AC%EB%88%85%EC%8A%A4-%EC%97%B0%EC%8A%B5)
++ [4주차_라즈베리파이 연습(LED)](url)
