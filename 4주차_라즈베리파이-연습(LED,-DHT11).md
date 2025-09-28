@@ -175,4 +175,4 @@ time.sleep(2.0)
 ![alt](https://i.ifh.cc/AM7ZLy.jpg)
 
 ### 결과 화면
-![alt](https://i.ifh.cc/3z92WO.png)
+![alt](https://i.ifh.cc/l2XrCs.jpg)
