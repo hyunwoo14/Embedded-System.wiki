@@ -68,7 +68,7 @@ V = I × R
 
 ### 실습 결과
 
-![alt](url)
+https://github.com/user-attachments/assets/cb4218af-645d-4bee-83a0-bd11f7d83c8e
 
 ## LED 실습3 Pull-down 저항 실습
 
@@ -89,7 +89,7 @@ V = I × R
 
 ### 실습 결과
 
-![alt](url)
+https://github.com/user-attachments/assets/88c93151-902d-4c75-824d-3b950cb2ec80
 
 ## DHT11 실습
 
