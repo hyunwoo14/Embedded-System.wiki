@@ -9,12 +9,13 @@
 ### 옴의 법칙
 
 옴의 법칙은 전기회로에서 전압(V), 전류(I), 저항(R)의 관계를 수식으로 표현한다.
+
 V = I × R
 + V: 전압(볼트, V)
 + I: 전류(암페어, A)
 + R: 저항(옴, Ω)
 
-[text](https://techweb.rohm.co.kr/wp-content/uploads/2025/04/01_ohms_law_triangle.webp)
+![alt](https://techweb.rohm.co.kr/wp-content/uploads/2025/04/01_ohms_law_triangle.webp)
 
 옴의 법칙에 따라 저항이 높아지면 같은 전압에서 흐르는 전류는 줄어들고, 저항이 낮으면 전류가 커진다. 이 법칙은 회로 설계와 해석의 기본 도구이다.
 
