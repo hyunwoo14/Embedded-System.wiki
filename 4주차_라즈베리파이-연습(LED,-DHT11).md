@@ -52,6 +52,12 @@ V = I × R
 
 ## LED 실습2 Pull-up 저항 실습
 
+![alt](https://img1.daumcdn.net/thumb/R1280x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdna%2FXcKVc%2Fbtrr9z9fI2K%2FAAAAAAAAAAAAAAAAAAAAADqRcqGSvFPjXk8Ok6HE_L5chVUvsIpA0ybYSXk411Ki%2Fimg.png%3Fcredential%3DyqXZFxpELC7KVnFOS48ylbz2pIh7yKj8%26expires%3D1759244399%26allow_ip%3D%26allow_referer%3D%26signature%3DuqMXXrTnU7ShPRZ3gkVEukoEq%252B4%253D)
+
++ Pull-up 저항은 입력 핀을 전원(VCC)에 연결하는 저항이다.
++ 스위치를 OFF(열림)하면 입력 핀은 저항을 통해 VCC에 연결되어 논리 ‘1’(HIGH) 값을 갖게 된다.
++ 스위치를 ON(닫힘)하면 입력 핀은 바로 GND에 연결되어 논리 ‘0’(LOW) 값이 된다.
+
 ### 실습 코드
 
 ### 연결 구조
@@ -59,6 +65,13 @@ V = I × R
 ### 실습 결과
 
 ## LED 실습3 Pull-down 저항 실습
+
+![alt](https://img1.daumcdn.net/thumb/R1280x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdna%2FboUb7K%2Fbtrr2SbktWT%2FAAAAAAAAAAAAAAAAAAAAANYt7LK22xBapn6kd9tGCQrHrxIwJKgNrg9qeyd67SKh%2Fimg.png%3Fcredential%3DyqXZFxpELC7KVnFOS48ylbz2pIh7yKj8%26expires%3D1759244399%26allow_ip%3D%26allow_referer%3D%26signature%3DX%252BDprNUH%252BqAcCsRyJCDO52q8Ja8%253D)
+
++ Pull-down 저항은 입력 핀을 GND에 연결하는 저항이다.
++ 스위치를 OFF(열림)하면 입력 핀은 저항을 통해 GND에 연결되어 논리 ‘0’(LOW) 값을 갖게 된다.
++ 스위치를 ON(닫힘)하면 입력 핀은 바로 VCC에 연결되어 논리 ‘1’(HIGH) 값이 된다.
++ 주로 입력이 평상시 0(LOW)이길 원할 때 사용한다.
 
 ### 실습 코드
 
