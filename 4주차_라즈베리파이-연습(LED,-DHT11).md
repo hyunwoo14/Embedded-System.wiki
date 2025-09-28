@@ -27,7 +27,7 @@ V = I × R
 
 ### 직류(DC)와 교류(AC)
 
-![alt](https://img1.daumcdn.net/thumb/R800x0/?scode=mtistory2&fname=https%3A%2F%2Ft1.daumcdn.net%2Fcfile%2Ftistory%2F9906AE4B5AC2583327)
+![alt](https://img1.daumcdn.net/thumb/R800x0/scode=mtistory2&fname=https%3A%2F%2Ft1.daumcdn.net%2Fcfile%2Ftistory%2F9906AE4B5AC2583327)
 + 직류(Direct Current): 전류가 항상 한 방향으로만 흐르는 형태를 의미하며, 직류에서는 전압과 전류가 일정하게 유지된다.
 + 교류(Alternating Current): 전류가 일정한 주기로 방향과 크기가 변하는 형태를 의미하며, 전류와 전압이 정현파(사인파)형태로 변동한다.
 
