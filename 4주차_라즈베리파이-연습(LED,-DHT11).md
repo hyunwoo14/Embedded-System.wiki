@@ -60,9 +60,15 @@ V = I × R
 
 ### 실습 코드
 
+![alt](url)
+
 ### 연결 구조
 
+![alt](url)
+
 ### 실습 결과
+
+![alt](url)
 
 ## LED 실습3 Pull-down 저항 실습
 
@@ -75,9 +81,50 @@ V = I × R
 
 ### 실습 코드
 
+![alt](url)
+
 ### 연결 구조
+
+![alt](url)
 
 ### 실습 결과
 
+![alt](url)
+
 ## DHT11 실습
+
+### 실습 환경 구성
+
+먼저 운영체제를 업그레이드 해주고
+```
+sudo apt-get update
+sudo apt-get upgrade
+```
+
+VNC Viewer에서 원격 접속을 한 뒤
+
+```
+git clone https://github.com/adafruit/Adafruit_Python_DHT.git
+```
+깃 파일을 클론해서 홈 디렉토리에 설치한다.
+
+"cd Adafruit_Python_DHT"를 입력해서 해당 폴더로 이동한 뒤
+
+```
+sudo python setup.py install
+```
+위 명령어를 실행해준다.
+
+다음 홈 디렉토리로 이동해서
+
+```
+sudo apt-get install –y libgpiod-dev
+```
+명령어로 libgpiod를 설치한다.
+
+``
+gpiodetect
+```
+위 명령어가 실행된다면 libgpiod가 설치가 완료 된 것이다.
+
 
