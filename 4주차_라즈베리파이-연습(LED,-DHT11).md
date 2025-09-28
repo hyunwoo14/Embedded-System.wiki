@@ -122,9 +122,57 @@ sudo apt-get install –y libgpiod-dev
 ```
 명령어로 libgpiod를 설치한다.
 
-``
+```
 gpiodetect
 ```
 위 명령어가 실행된다면 libgpiod가 설치가 완료 된 것이다.
 
+```
+sudo usermod -aG gpio pi
+```
+위 명령어로 gpio 그룹에 사용자가 추가되어 있는지 확인한 뒤 리붓한다.
 
+다음으로
+```
+sudo pip3 install adafruit-circuitpython-dht
+```
+이 명령어로 dht11 실습을 위한 파이썬 라이브러리를 설치한다.
+
+오류가 나지 않는다면 그대로 진행하면 되지만 
+''error: externally-managed-environment''로 시작하는 오류 메세지가 나온다면 가상환경을 생성해서 파이썬 라이브러리를 설치한다.
+
+```
+python3 -m venv ~/dht11_env
+```
+위 명령어로 가상환경을 생성하고
+
+```
+source ~/dht11_env/bin/activate
+```
+가상환경을 활성화 해준다.
+
+```
+pip3 install adafruit-circuitpython-dht
+```
+다음으로 가상환경 내에서 파이썬 라이브러리를 설치했다.
+
+geany에서 홈 디렉토리에 파일을 생성한 다음
+```
+import time
+import board
+import adafruit_dht
+
+dhtDevice = adafruit_dht.DHT11(board.D4)
+temperature_c = dhtDevice.temperature        
+temperature_f = temperature_c * (9 / 5) + 32    
+humidity = dhtDevice.humidity
+print("Temp: {:.1f} F / {:.1f} C    Humidity: {}% ".format(temperature_f, temperature_c, humidity))
+time.sleep(2.0)
+```
+이 코드를 입력해준다.
+
+### 연결 구조
+![alt](url)
+
+### 결과 화면
+![alt](url)
