@@ -40,15 +40,15 @@ V = I × R
 
 ### 실습 코드
 
-![alt](url)
+![alt](https://i.ifh.cc/qTDpOq.png)
 
 ### 연결 구조
 
-![alt](url)
+![alt](https://i.ifh.cc/wAoQdN.jpg)
 
 ### 실습 결과
 
-![alt](url)
+![alt](https://i.ifh.cc/l8LNCB.jpg)
 
 ## LED 실습2 Pull-up 저항 실습
 
@@ -60,11 +60,11 @@ V = I × R
 
 ### 실습 코드
 
-![alt](url)
+![alt](https://i.ifh.cc/YYg7Ln.png)
 
 ### 연결 구조
 
-![alt](url)
+![alt](https://i.ifh.cc/wH7hBV.jpg)
 
 ### 실습 결과
 
@@ -81,11 +81,11 @@ https://github.com/user-attachments/assets/cb4218af-645d-4bee-83a0-bd11f7d83c8e
 
 ### 실습 코드
 
-![alt](url)
+![alt](https://i.ifh.cc/xXoH2w.png)
 
 ### 연결 구조
 
-![alt](url)
+![alt](https://i.ifh.cc/am05lz.jpg)
 
 ### 실습 결과
 
@@ -172,7 +172,7 @@ time.sleep(2.0)
 이 코드를 입력해준다.
 
 ### 연결 구조
-![alt](url)
+![alt](https://i.ifh.cc/AM7ZLy.jpg)
 
 ### 결과 화면
-![alt](url)
+![alt](https://i.ifh.cc/3z92WO.png)
