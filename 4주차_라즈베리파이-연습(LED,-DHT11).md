@@ -36,19 +36,35 @@ V = I × R
 ### GPIO
 ![alt](https://cdn.sparkfun.com/assets/learn_tutorials/4/2/4/header_pinout.jpg)
 
-### 실습1 GPIO 라이브러리 사용
+## 실습1 GPIO 라이브러리 사용
 
-```
-from gpiozero import LED
+### 실습 코드
 
-led = LED(12)
+![alt](url)
 
-while True:
-   number_input = int(input("Enter 0 or 1: "))
-   if number_input ==1:
-       led.on()
-       print('P1 on -> led1 on')
-   elif number_input == 0:
-       led.off()
-       print('P1 off -> led1 off')
-```
+### 연결 구조
+
+![alt](url)
+
+### 실습 결과
+
+![alt](url)
+
+## LED 실습2 Pull-up 저항 실습
+
+### 실습 코드
+
+### 연결 구조
+
+### 실습 결과
+
+## LED 실습3 Pull-down 저항 실습
+
+### 실습 코드
+
+### 연결 구조
+
+### 실습 결과
+
+## DHT11 실습
+
