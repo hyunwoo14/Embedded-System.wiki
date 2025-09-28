@@ -33,8 +33,8 @@ V = I × R
 
 ## LED 실습
 
-### GPIO
-![alt](https://cdn.sparkfun.com/assets/learn_tutorials/4/2/4/header_pinout.jpg)
+### GPIO 구조
+![alt](https://mblogthumb-phinf.pstatic.net/MjAxODEwMDFfMTk4/MDAxNTM4MzI0MTU0ODk3.kw20vewOPPIvv0FSGxNfWpSL59HX--QzcdCBFZK4ttQg.ApQUm-4dA045KRV1Lbrz0_uB5V6k3IPZqYCaiHV9q_gg.JPEG.pk3152/%EB%9D%BC%EC%A6%88%EB%B2%A0%EB%A6%AC%ED%8C%8C%EC%9D%B4GPIO.jpg?type=w800)
 
 ## 실습1 GPIO 라이브러리 사용
 
