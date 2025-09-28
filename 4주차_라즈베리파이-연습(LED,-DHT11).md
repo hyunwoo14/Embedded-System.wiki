@@ -19,4 +19,15 @@ V = I × R
 
 옴의 법칙에 따라 저항이 높아지면 같은 전압에서 흐르는 전류는 줄어들고, 저항이 낮으면 전류가 커진다. 이 법칙은 회로 설계와 해석의 기본 도구이다.
 
-### 
+### 아날로그와 디지털 신호
+
+![alt](https://d2u1z1lopyfwlx.cloudfront.net/thumbnails/ca904495-871a-5bfb-b854-4bea1978e23b/bdb0473e-2735-5f9e-9d8d-b9e75c1fca23.jpg)
++ 아날로그 신호는 시간에 따라 연속적으로 변화하는 신호이며, 소리나 온도 등 자연의 대부분이 아날로그 형태다.
++ 디지털 신호는 연속적이지 않고, 불연속적인 값(0과 1)만을 사용하며, 컴퓨터나 마이크로프로세서 등이 디지털 신호로 정보를 처리한다.
+
+### 직류(DC)와 교류(AC)
+
+![alt](https://img1.daumcdn.net/thumb/R800x0/?scode=mtistory2&fname=https%3A%2F%2Ft1.daumcdn.net%2Fcfile%2Ftistory%2F9906AE4B5AC2583327)
++ 직류(Direct Current): 전류가 항상 한 방향으로만 흐르는 형태를 의미하며, 직류에서는 전압과 전류가 일정하게 유지된다.
++ 교류(Alternating Current): 전류가 일정한 주기로 방향과 크기가 변하는 형태를 의미하며, 전류와 전압이 정현파(사인파)형태로 변동한다.
+
