@@ -31,3 +31,24 @@ V = I × R
 + 직류(Direct Current): 전류가 항상 한 방향으로만 흐르는 형태를 의미하며, 직류에서는 전압과 전류가 일정하게 유지된다.
 + 교류(Alternating Current): 전류가 일정한 주기로 방향과 크기가 변하는 형태를 의미하며, 전류와 전압이 정현파(사인파)형태로 변동한다.
 
+## LED 실습
+
+### GPIO
+![alt](https://cdn.sparkfun.com/assets/learn_tutorials/4/2/4/header_pinout.jpg)
+
+### 실습1 GPIO 라이브러리 사용
+
+```
+from gpiozero import LED
+
+led = LED(12)
+
+while True:
+   number_input = int(input("Enter 0 or 1: "))
+   if number_input ==1:
+       led.on()
+       print('P1 on -> led1 on')
+   elif number_input == 0:
+       led.off()
+       print('P1 off -> led1 off')
+```
