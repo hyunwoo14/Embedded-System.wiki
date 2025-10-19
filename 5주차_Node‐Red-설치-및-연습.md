@@ -12,6 +12,9 @@ Node-RED는 웹 기반의 시각적 프로그래밍 도구로, 특히 사물 인
 + 다양한 네트워크 프로토콜 및 장비 연동(MQTT, HTTP 등)
 + 데이터 전처리, 필터링, 배포 등 다양한 자동화 작업
 
-
-
+## Node-Red 설치
+라즈베리파이 터미널에 아래와 같은 코드를 입력하고 설치한다.
+```
 bash <(curl -sL https://raw.githubusercontent.com/node-red/linux-installers/master/deb/update-nodejs-and-nodered)
+```
+
