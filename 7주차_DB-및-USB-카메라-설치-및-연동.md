@@ -86,7 +86,7 @@ time 칼럼을 제일 뒤로 이동시킨뒤 확인하고
 
 ```
 truncate collect_data;
-``
+```
 실습을 위해 테이블을 비워준다.
 
 ## Node-Red와 MariaDB 연동
