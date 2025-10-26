@@ -13,3 +13,20 @@ MariaDB는 오픈 소스 관계형 데이터베이스 관리 시스템(RDBMS)이
 4. 보안 강화 기능 : 데이터 암호화, SSL/TLS 연결, 감사 로그 등을 제공해 기업 환경에서도 안전하게 데이터를 관리할 수 있습니다.
 
 ## mariaDB 설치
+
+sudo apt-get install mariadb-server
+
+sudo service mysql start
+
+sudo service mysql status
+
+sudo mysql –u root –p
+
+SET PASSWORD FOR 'root'@'localhost' = PASSWORD('1228');
+
+CREATE user ‘raspi_user’@’%’ IDENTIFIED BY ‘123’;
+
+CREATE DATABASE raspi_dht11 CHARACTER SET utf8 collate utf8_general_ci;
+
+GRANT ALL PRIVILEGES ON *.* TO 'raspi_user'@'%'; 
+
