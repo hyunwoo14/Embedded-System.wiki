@@ -24,12 +24,14 @@ sudo service mysql start
 sudo service mysql status
 ```
 ![alt](https://i.ifh.cc/7agmtS.jpg)
+
 MariaDB를 시작하고 정상으로 실행 중인지 확인한다.
 
 ```
 sudo mysql –u root –p
 ```
 ![alt](https://i.ifh.cc/TcYBGR.png)
+
 root 사용자로 접속한다.
 
 ```
@@ -41,6 +43,7 @@ SET PASSWORD FOR 'root'@'localhost' = PASSWORD('1228');
 CREATE user ‘raspi_user’@’%’ IDENTIFIED BY ‘123’;
 ```
 ![alt](https://i.ifh.cc/pkptck.png)
+
 새 사용자 raspi_user를 생성하고 비밀번호를 설정한다.
 
 ```
@@ -49,6 +52,7 @@ CREATE DATABASE raspi_dht11 CHARACTER SET utf8 collate utf8_general_ci;
 GRANT ALL PRIVILEGES ON *.* TO 'raspi_user'@'%'; 
 ```
 ![alt](https://i.ifh.cc/21xAmr.png)
+
 데이터베이스를 생성하고 모든 권한을 부여해 준다.
 
 ```
@@ -62,6 +66,7 @@ show databases;
 use raspi_dht11;
 ```
 ![alt](https://i.ifh.cc/LY5l63.png)
+
 데이터베이스 목록을 출력한 뒤 raspi_dht11 데이터베이스를 실행하도록 변경한다.
 
 ```
@@ -75,6 +80,7 @@ INSERT INTO collect_data VALUES('dht11','2020-10-09 14:15:14',27.4,77,50);
 SELECT * FROM collect_data;
 ```
 ![alt](https://i.ifh.cc/fGNrPY.png)
+
 위 코드로 잘 들어갔는지 확인 후
 
 ```
@@ -83,27 +89,32 @@ ALTER TABLE collect_data CHANGE COLUMN collect_time time DATETIME;
 ALTER TABLE collect_data CHANGE COLUMN sensor sensor_id VARCHAR(30);
 ```
 ![alt](https://i.ifh.cc/6bwY1M.png)
+
 collect_time 칼럼명을 time 으로 sensor 컬럼명을 sensor_id 로 수정하는 코드를 입력한다.
 
 ```
 ALTER TABLE collect_data MODIFY COLUMN time datetime AFTER humidity;
 ```
 ![alt](https://i.ifh.cc/AWfVt8.png)
+
 time 칼럼을 제일 뒤로 이동시킨뒤 확인하고
 
 ```
 truncate collect_data;
 ```
 ![alt](https://i.ifh.cc/HPOjb7.png)
+
 실습을 위해 테이블을 비워준다.
 
 ## Node-Red와 MariaDB 연동
 
 ![alt](https://i.ifh.cc/XkV2ZF.png)
+
 먼저 Node-Red에 mysql을 설치한다.
 
 ## 노드 구성
 ![alt](https://i.ifh.cc/XFH6jT.png)
+
 전체 노드 구성이다.
 
 ### inject 노드
@@ -119,18 +130,21 @@ truncate collect_data;
 sudo apt-get install fswebcam
 ```
 ![alt](https://i.ifh.cc/fNAGX2.png)
+
 위 소프트 웨어를 설치한다.
 
 ```
 v4l2-ctl --list-devices
 ```
 ![alt](https://i.ifh.cc/wP7KtM.png)
+
 카메라 연결을 확인한다.
 
 ```
 fswebcam -d /dev/video0 test_image.jpg
 ```
 ![alt](https://i.ifh.cc/xLa2am.jpg)
+
 카메라에서 사진을 찍어 test_image.jpg로 저장한다.
 
 ### 필수 노드 설치
@@ -144,6 +158,7 @@ fswebcam -d /dev/video0 test_image.jpg
 
 ## 노드 구성
 ![alt](https://i.ifh.cc/MBQJAz.png)
+
 전체 노드 구성이다.
 
 ### inject노드
