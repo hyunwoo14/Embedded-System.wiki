@@ -50,7 +50,7 @@ bash <(curl -sL https://raw.githubusercontent.com/node-red/linux-installers/mast
 
 ### 노드 구성
 
-![alt](url)
+![alt](https://i.ifh.cc/Ry6cGf.png)
 전체 노드 구성이다.
 
 ### numeric 노드
