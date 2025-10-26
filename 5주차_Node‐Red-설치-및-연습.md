@@ -17,4 +17,90 @@ Node-RED는 웹 기반의 시각적 프로그래밍 도구로, 특히 사물 인
 ```
 bash <(curl -sL https://raw.githubusercontent.com/node-red/linux-installers/master/deb/update-nodejs-and-nodered)
 ```
+![alt](https://i.ifh.cc/HXAAT5.png)
 
+## 실습1: 웹 API를 활용한 실시간 날씨 정보 표시기
+
+### 노드 구성
+
+![alt](https://i.ifh.cc/bhjVpF.png)
+전체 노드 구성이다.
+
+### text input 노드
+
+![alt](https://i.ifh.cc/681lxY.png)
+
+### function 노드
+
+![alt](https://i.ifh.cc/ZqSxsM.png)
+
+### http request 노드
+
+![alt](https://i.ifh.cc/AQAZXa.png)
+
+### function2 노드
+
+![alt](https://i.ifh.cc/KB1waN.png)
+
+### text 노드
+
+![alt](https://i.ifh.cc/fR3hrY.png)
+
+## 실습2: 사용자 지정 타이머 및 카운트다운 알림 시스템
+
+### 노드 구성
+
+![alt](url)
+전체 노드 구성이다.
+
+### numeric 노드
+
+![alt](https://i.ifh.cc/moHSqh.png)
+
+### change 노드
+
+![alt](https://i.ifh.cc/Vz17oD.png)
+
+### button 노드
+
+![alt](https://i.ifh.cc/rcjGJt.png)
+
+### function 노드
+
+![alt](https://i.ifh.cc/GMXRC4.png)
+
+### delay 노드
+
+![alt](https://i.ifh.cc/VjmtQm.png)
+
+### change 노드
+
+
+![alt](https://i.ifh.cc/mbSNRB.png)
+
+### notification 노드
+
+![alt](https://i.ifh.cc/1o5k4z.png)
+
+## 실습3: 텍스트 문장 자동 대문자 변환 및 문자열 필터링
+
+### 노드 구성
+
+![alt](https://i.ifh.cc/qJQ9qx.png)
+전체 노드 구성이다.
+
+### text input 노드
+
+![alt](https://i.ifh.cc/qsmRn4.png)
+
+### function 노드
+
+![alt](https://i.ifh.cc/59sBYo.png)
+
+### functiom2 노드
+
+![alt](https://i.ifh.cc/k7LCLJ.png)
+
+### text 노드
+
+![alt](https://i.ifh.cc/h7y6LP.png)
