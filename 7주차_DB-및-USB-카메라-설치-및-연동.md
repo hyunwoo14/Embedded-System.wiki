@@ -13,9 +13,10 @@ MariaDB는 오픈 소스 관계형 데이터베이스 관리 시스템(RDBMS)이
 4. 보안 강화 기능 : 데이터 암호화, SSL/TLS 연결, 감사 로그 등을 제공해 기업 환경에서도 안전하게 데이터를 관리할 수 있습니다.
 
 ## mariaDB 설치
-
+```
 sudo apt-get install mariadb-server
-
+```
+먼저 MariaDB 서버를 설치한다.
 sudo service mysql start
 
 sudo service mysql status
@@ -30,3 +31,20 @@ CREATE DATABASE raspi_dht11 CHARACTER SET utf8 collate utf8_general_ci;
 
 GRANT ALL PRIVILEGES ON *.* TO 'raspi_user'@'%'; 
 
+FLUSH PRIVILEGES;
+
+show databases;
+
+use raspi_dht11;
+
+CREATE TABLE collect_data(sensor varchar(30) not null, collect_time datetime not null, temp_c float,temp_f float, humidity float);
+
+INSERT INTO collect_data VALUES('dht11','2020-10-09 14:15:14',27.4,77,50);
+
+SELECT * FROM collect_data;
+
+ALTER TABLE collect_data CHANGE COLUMN collect_time time DATETIME;
+
+ALTER TABLE collect_data CHANGE COLUMN sensor sensor_id VARCHAR(30);
+
+ALTER TABLE collect_data MODIFY COLUMN time datetime AFTER humidity;
