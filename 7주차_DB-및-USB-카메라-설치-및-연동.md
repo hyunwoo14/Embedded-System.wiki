@@ -1,7 +1,6 @@
 # DB 및 USB 카메라 설치 및 연동
 
-## 
-MariaDB란?
+## MariaDB란?
 
 MariaDB는 오픈 소스 관계형 데이터베이스 관리 시스템(RDBMS)이며, MySQL의 창립자들이 MySQL이 오라클에 인수된 후 상용화 우려에 대응해 2009년에 개발한 시스템입니다. MariaDB는 MySQL과 높은 호환성을 유지하며 같은 API 및 명령 체계를 사용해 MySQL을 대체할 수 있고, 무료로 제공됩니다. C와 C++로 작성되었으며, 다양한 운영 체제(Windows, Linux, macOS)와 여러 프로그래밍 언어(C, C#, Java, Python)를 지원합니다.
 
