@@ -118,9 +118,15 @@ truncate collect_data;
 
 ### inject 노드
 
+![alt](https://i.ifh.cc/d4cN2r.png)
+
 ### rpi-dht22 노드
 
+![alt](https://i.ifh.cc/AVXMnt.png)
+
 ### function 노드
+
+![alt](https://i.ifh.cc/dv8Z79.png)
 
 ```
 var sensor = msg.topic;
@@ -143,7 +149,12 @@ console.log(msg.payload);
 
 return msg;
 ```
+
+위는 function의 코드이다.
+
 ### mysql 노드
+
+![alt](https://i.ifh.cc/AQJ9KS.png)
 
 ### DB 결과
 
