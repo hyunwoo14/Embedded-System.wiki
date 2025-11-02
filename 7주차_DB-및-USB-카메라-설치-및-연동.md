@@ -165,7 +165,7 @@ SELECT * FROM collect_data ORDER BY time DESC;
 ```
 위 코드를 입력하면 아래 결과 사진처럼 나온다.
 
-![alt](url)
+![alt](https://i.ifh.cc/W96j4x.png)
 
 dht11에 문제가 있는 것 같아 dht11 센서를 교체하고 한번 다시 시도해 보겠습니다.
 
