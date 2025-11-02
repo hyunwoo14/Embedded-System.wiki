@@ -117,12 +117,46 @@ truncate collect_data;
 전체 노드 구성이다.
 
 ### inject 노드
-실습은 완료 했는데 캡처를 못하고 라즈베리파이에 이상이 생겨 빠른시일 내에 수정하겠습니다.
+
 ### rpi-dht22 노드
 
 ### function 노드
 
+```
+var sensor = msg.topic;
+
+var timezoneOffset = new Date().getTimezoneOffset() *60000;
+var localDate = new Date(Date.now() - timezoneOffset);
+var timeStr = localDate.toISOString().slice(0, 19).replace('T', ' ');
+
+var temp_c = msg.payload;
+var temp_f = temp_c * (9/5) + 32;
+var humid = msg.humidity;
+
+msg.payload = [sensor, temp_c, temp_f, humid, timeStr];
+
+msg.topic = 
+    "INSERT INTO collect_data (`sensor_id`,`temp_c`,`temp_f`,`humidity`,`time`)" +
+    "VALUES (?,?,?,?,?)";
+    
+console.log(msg.payload);
+
+return msg;
+```
 ### mysql 노드
+
+### DB 결과
+
+```
+mysql -u raspi_user -p
+USE raspi_dht11;
+SELECT * FROM collect_data ORDER BY time DESC;
+```
+위 코드를 입력하면 아래 결과 사진처럼 나온다.
+
+![alt](url)
+
+dht11에 문제가 있는 것 같아 dht11 센서를 교체하고 한번 다시 시도해 보겠습니다.
 
 ## USB 카메라 설정
 ```
