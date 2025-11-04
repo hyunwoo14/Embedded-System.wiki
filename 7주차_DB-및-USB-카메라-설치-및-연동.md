@@ -201,31 +201,46 @@ fswebcam -d /dev/video0 test_image.jpg
 위 3개의 필수 노드를 설치해준다.
 
 ## 노드 구성
-![alt](https://i.ifh.cc/MBQJAz.png)
+![alt](https://i.ifh.cc/0PntAc.png)
 
 전체 노드 구성이다.
 
 ### inject노드
+
 ![alt](https://i.ifh.cc/tm98Ko.png)
 
+### gauge 노드
+
+![alt](https://i.ifh.cc/KZN758.png)
+
 ### chart 노드
-![alt](https://i.ifh.cc/VBxV5x.png)
+
+![alt](https://i.ifh.cc/22sx5O.png)
 
 ### usbcamera 노드
+
 ![alt](https://i.ifh.cc/yklHQ0.png)
 
 ### base64 노드
+
 ![alt](https://i.ifh.cc/kQqHHJ.png)
 
+### function 노드
+
+![alt](https://i.ifh.cc/PAN4aC.png)
+
 ### template 노드
-![alt](https://i.ifh.cc/1koxml.png)
+
+기능 temmplate 노드
+![alt](https://i.ifh.cc/xlW1sl.png)
 
 ```
 <div style="text-align:center;">
   <img src="data:image/jpeg;base64,{{msg.payload}}" style="width:100%; max-width:480px; border-radius:10px;" />
 </div> 
 ```
-![alt](https://i.ifh.cc/1koxml.png)
+UI template 노드
+![alt](https://i.ifh.cc/oRAB2R.png)
 
 ```
 <div style="text-align:center; padding:10px;">
@@ -245,3 +260,13 @@ fswebcam -d /dev/video0 test_image.jpg
 ```
 ### image 노드
 ![alt](https://i.ifh.cc/OHR0cp.png)
+
+##  결과
+
+### 플로우 화면
+
+![alt](https://i.ifh.cc/v0mcB6.png)
+
+### 대시보드 화면
+
+![alt](https://i.ifh.cc/LCbw82.jpg)
