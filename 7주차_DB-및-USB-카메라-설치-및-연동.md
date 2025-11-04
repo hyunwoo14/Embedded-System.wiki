@@ -220,7 +220,28 @@ fswebcam -d /dev/video0 test_image.jpg
 ### template 노드
 ![alt](https://i.ifh.cc/1koxml.png)
 
+```
+<div style="text-align:center;">
+  <img src="data:image/jpeg;base64,{{msg.payload}}" style="width:100%; max-width:480px; border-radius:10px;" />
+</div> 
+```
 ![alt](https://i.ifh.cc/1koxml.png)
 
+```
+<div style="text-align:center; padding:10px;">
+  <h3>📷 현재 촬영된 이미지</h3>
+  <img 
+    src="data:image/jpeg;base64,{{msg.image}}" 
+    alt="Camera Image"
+    style="
+      width:auto;
+      max-width:90%;
+      max-height:300px;
+      border-radius:10px;
+      box-shadow:0 0 10px rgba(0,0,0,0.3);
+      object-fit:contain;
+    " />
+</div>
+```
 ### image 노드
 ![alt](https://i.ifh.cc/OHR0cp.png)
