@@ -112,6 +112,7 @@ truncate collect_data;
 먼저 Node-Red에 mysql을 설치한다.
 
 ## 노드 구성
+
 ![alt](https://i.ifh.cc/XFH6jT.png)
 
 전체 노드 구성이다.
@@ -201,6 +202,7 @@ fswebcam -d /dev/video0 test_image.jpg
 위 3개의 필수 노드를 설치해준다.
 
 ## 노드 구성
+
 ![alt](https://i.ifh.cc/0PntAc.png)
 
 전체 노드 구성이다.
@@ -232,6 +234,7 @@ fswebcam -d /dev/video0 test_image.jpg
 ### template 노드
 
 기능 temmplate 노드
+
 ![alt](https://i.ifh.cc/xlW1sl.png)
 
 ```
@@ -240,6 +243,7 @@ fswebcam -d /dev/video0 test_image.jpg
 </div> 
 ```
 UI template 노드
+
 ![alt](https://i.ifh.cc/oRAB2R.png)
 
 ```
@@ -269,4 +273,4 @@ UI template 노드
 
 ### 대시보드 화면
 
-![alt](https://i.ifh.cc/LCbw82.jpg)
+![alt](https://i.ifh.cc/NN477K.png)
